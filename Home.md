@@ -11,12 +11,26 @@ Please contact to Tomo, and he can bridge to KEK.
 
 2. Set up the KEKCC account by installing the basic tools.
 Set the account SHELL to be BASH. Login to KEKCC, 
+
 ``````> bash ``````
+
 To check your shell, do 
+
 ``````> echo $SHELL``````
+
 The LB_SYSPL might work with tcshrc but didn't confirm to work as it should. 
 
-Create your own directory structures under group_lb (LiteBIRD group "data" directory) as
+2. download LB_SYSPL_v4.2 from github as 
+
+`git clone https://github.com/tmatsumu/LB_SYSPL_v4.2.git`
+
+Create your own directory structures under 
+
+`> mkdir /group/cmb/litebird/usr/your_account_name/LB_SYSPL_v4.2`
+
+`> cd /group/cmb/litebird/usr/your_account_name/`
+
+group_lb (LiteBIRD group "data" directory) as
 > cd /home/cmb/your_account_name/group_lb/usr/    （make your own directory under usr）> mkdir your_account_name
 
 Necessary tools to use LB_SYSPL, 
