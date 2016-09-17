@@ -9,11 +9,11 @@ Please contact to Tomo, and he can bridge to KEK.
 [http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html](http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html)
 [http://ccwww.kek.jp/ccsupport/ccapply/account/index.html](http://ccwww.kek.jp/ccsupport/ccapply/account/index.html)
 
-2, Set up the KEKCC account by installing the basic tools.
+2. Set up the KEKCC account by installing the basic tools.
 Set the account SHELL to be BASH. Login to KEKCC, 
-> bash
+``````> bash ``````
 To check your shell, do 
-> echo $SHELL
+``````> echo $SHELL``````
 The LB_SYSPL might work with tcshrc but didn't confirm to work as it should. 
 
 Create your own directory structures under group_lb (LiteBIRD group "data" directory) as
