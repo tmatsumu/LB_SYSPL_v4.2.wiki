@@ -2,11 +2,6 @@
 
 This page describes how-to-use B_SYSPL_vN.N.
 
-### Download
-download LB_SYSPL_v4.2 from github as 
-
-`> git clone https://github.com/tmatsumu/LB_SYSPL_v4.2.git`
-
 ### Assumptions
 * We assume you will be using this set of codes in kekcc. Currently LB_SYSPL_v4.2 runs kekcc and running at the different platform is in progress. 
 * Accessible to the standard python tools, including python, numpy, pylab, scipy, healpy. 
@@ -25,10 +20,14 @@ LB_SYSPL_v4.2 contains the two major codes
 * pyScan: generate the boresight pointing. (corresponds to the step 1)
 * Simulator: tod based simulation/mapmaking/anafast (corresponding the step 2-6)
 
+### Download
+download LB_SYSPL_v4.2 from github as 
+
+`> git clone https://github.com/tmatsumu/LB_SYSPL_v4.2.git`
 
 ### Install
 
-1. KEKCC has the required libraries and python modules if you set the path in .bash_profile as 
+KEKCC has the required libraries and python modules if you set the path in .bash_profile as 
 
 `export PYTHONPATH=/group/cmb/litebird/common_tools/opt/bin/:/group/cmb/litebird/common_tools/opt/:$PYTHONPATH`
 
@@ -49,6 +48,12 @@ The above PATH allows you to access
 * pyephem
 * cfitsio
 * Healpix3.31
+
+### Initial setup
+`> cd LB_SYSPL_v4.2`
+
+Check the README.md and also do
+`> init.sh`
 
 ### Beyond the initial setup
 How to run [pyScan](pyScan) and [Simulator](Simulator)?
