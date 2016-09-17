@@ -2,13 +2,13 @@ Welcome to the LB_SYSPL_v4.2 wiki!
 
 Japanese/English
 
-This page describes how-to-use the tools which Tomo has developed to study the systematic with white noise for LiteBIRD, called LB_SysPipeline.
- LB-SYSPL Development status
-LB-SYSPL how to debug/modify the codes as a developer 
-1, Obtain KEKCC account
+This page describes how-to-use B_SYSPL_v*.*.
+
+1. Obtain KEKCC account
 Please contact to Tomo, and he can bridge to KEK.
-http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html
-http://ccwww.kek.jp/ccsupport/ccapply/account/index.html
+[http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html](http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html)
+[http://ccwww.kek.jp/ccsupport/ccapply/account/index.html](http://ccwww.kek.jp/ccsupport/ccapply/account/index.html)
+
 2, Set up the KEKCC account by installing the basic tools.
 Set the account SHELL to be BASH. Login to KEKCC, 
 > bash
@@ -253,4 +253,3 @@ path_to_fits_file.fitsは例えば　/group/cmb/litebird/simdata/Maps/CMB/CMB/ba
 field = 0 (T), 1 (Q), 2 (U)
 range 100
 title 好きなタイトル
-
