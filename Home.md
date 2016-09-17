@@ -1,6 +1,11 @@
 # Welcome to the LB_SYSPL_v4.2 wiki!
 
-This page describes how-to-use B_SYSPL_v*.*.
+This page describes how-to-use B_SYSPL_vN.N.
+
+### Download
+download LB_SYSPL_v4.2 from github as 
+
+`> git clone https://github.com/tmatsumu/LB_SYSPL_v4.2.git`
 
 ### Assumptions
 * We assume you will be using this set of codes in kekcc. Currently LB_SYSPL_v4.2 runs kekcc and running at the different platform is in progress. 
@@ -45,5 +50,22 @@ The above PATH allows you to access
 * cfitsio
 * Healpix3.31
 
+### Beyond the initial setup
 How to run [pyScan](pyScan) and [Simulator](Simulator)?
 
+
+***
+1. If you do not have a KEKCC account, please contact to Tomo or someone from KEK CMB group,
+[http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html](http://ccwww.kek.jp/ccsupport/ccapply/systemapply/systemapply.html)
+[http://ccwww.kek.jp/ccsupport/ccapply/account/index.html](http://ccwww.kek.jp/ccsupport/ccapply/account/index.html)
+
+2. Set up the KEKCC account by installing the basic tools.
+Set the account SHELL to be BASH. Login to KEKCC, 
+
+`> bash `
+
+To check your shell, do 
+
+`> echo $SHELL`
+
+The LB_SYSPL might work with tcshrc but didn't confirm to work as it should. 
