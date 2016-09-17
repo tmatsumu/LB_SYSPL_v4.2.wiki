@@ -28,7 +28,7 @@ LB_SYSPL_v4.2 contains the two major codes
 
 ### Install
 
-1. You need python2.7 and the following libraries and python modules. KEKCC has these libraries if you set the path in .bash_profile as 
+1. KEKCC has the required libraries and python modules if you set the path in .bash_profile as 
 
 `export PYTHONPATH=/group/cmb/litebird/common_tools/opt/bin/:/group/cmb/litebird/common_tools/opt/:$PYTHONPATH`
 
