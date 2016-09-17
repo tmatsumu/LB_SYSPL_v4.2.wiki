@@ -53,6 +53,7 @@ The above PATH allows you to access
 `> cd LB_SYSPL_v4.2`
 
 Check the README.md and also do
+
 `> init.sh`
 
 ### Beyond the initial setup
