@@ -57,6 +57,8 @@ Create your own directory structures under
 
 `> cd /group/cmb/litebird/usr/your_account_name/`
 
+### Disk space
+The sim with 370 detectors and 1 year long simulation without generating TOD produce 32 GB. 
 
 ## Systematics
 
