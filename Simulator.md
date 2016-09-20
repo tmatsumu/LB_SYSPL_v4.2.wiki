@@ -57,6 +57,19 @@ Create your own directory structures under
 
 `> cd /group/cmb/litebird/usr/your_account_name/`
 
+
+## Systematics
+
+### Gain variation
+
+* in par_example.py, the default setting for the gain variation is 
+
+`db_gain=dir_DB+'/gain_db/relgain_flat_bias_0p05.db'`
+
+`gain_type='ideal' `
+
+
+
 group_lb (LiteBIRD group "data" directory) as
 > cd /home/cmb/your_account_name/group_lb/usr/    （make your own directory under usr）> mkdir your_account_name
 
