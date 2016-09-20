@@ -58,9 +58,9 @@ Create your own directory structures under
 `> cd /group/cmb/litebird/usr/your_account_name/`
 
 ### Disk space
-The sim with 370 detectors and 1 year long simulation without generating TOD produce 32 GB. 
-After cleaning the npz files, it reduces to 19 GB.
-After cleaning the npy files, it reduces to 261 MB.
+* The sim with 370 detectors and 1 year long simulation without generating TOD produce 32 GB. 
+* After cleaning the npz files, it reduces to 19 GB.
+* After cleaning the npy files, it reduces to 261 MB.
 
 ## Systematics
 
