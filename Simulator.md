@@ -86,6 +86,9 @@ For the corresponding .db file, please go and look at
 
 The `_r` and `_c` are random and correlated among the detectors.
 
+[gain variation sim results](gain variation sim results)
+
+***
 
 
 group_lb (LiteBIRD group "data" directory) as
