@@ -68,6 +68,24 @@ Create your own directory structures under
 
 `gain_type='ideal' `
 
+In order to run the gain variation simulation, you can prepare your own .db file. We currently have the following options to run: 
+
+`gain_type='bias'`
+
+`gain_type='random_r'`
+
+`gain_type='random_c'`
+
+`gain_type='1of_r'`
+
+`gain_type='1of_c'`
+
+For the corresponding .db file, please go and look at 
+
+`> /group/cmb/litebird/simdata/DB/gain_db`
+
+The `_r` and `_c` are random and correlated among the detectors.
+
 
 
 group_lb (LiteBIRD group "data" directory) as
